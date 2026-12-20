@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  padding: 110px 15px;
+  background: linear-gradient(rgba(10, 25, 47, 0.78), rgba(10, 25, 47, 0.78)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.workshop-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.workshop-card img {
+  height: 210px;
+  object-fit: cover;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+footer {
+  line-height: 1.7;
+}
